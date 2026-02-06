@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Day - Feb 7</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant:wght@400;600&family=Poppins:wght@300;400;500&family=Inter:wght@300;400&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme theme-rose">
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="music-toggle" id="musicToggle">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Music</span>
+    </div>
+    <div class="petal-toggle" id="petalToggle" title="Toggle rose petals">
+        <span class="petal-icon">🌹</span>
+    </div>
+
+    <a href="index.html" class="back-button">← Back</a>
+
+    <div class="page-container">
+        <div class="page-content">
+            <h1 class="page-title">Rose Day</h1>
+            
+            <div class="page-text fade-in-1">
+                You're gentle like calm mornings,
+            </div>
+            <div class="page-text fade-in-2">
+                strong like quiet storms,
+            </div>
+            <div class="page-text fade-in-3">
+                and beautiful in ways words fail to explain.
+            </div>
+            
+            <div class="page-quote fade-in-4">
+                Some roses grow in gardens… some grow in hearts.
+            </div>
+            
+            <div class="photo-container fade-in-6">
+                <!-- Montage: local assets + original photos preserved -->
+                    <div class="photo-montage">
+                    <div class="montage-item">
+                        <img src="assets/pic3.jpeg" alt="pic3" class="montage-photo">
+                    </div>
+                    <div class="montage-item">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80" alt="unsplash1" class="montage-photo">
+                    </div>
+                    <div class="montage-item">
+                        <img src="assets/pic4.jpeg" alt="pic4" class="montage-photo">
+                    </div>
+                </div>
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255, 192, 203, 0.06); pointer-events: none; border-radius: 20px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Letter Modal (enhanced) -->
+    <button class="open-letter-btn" id="openLetterBtn">Open the letter</button>
+
+    <div class="letter-modal" id="letterModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-paper" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="Close letter">×</button>
+            <div class="paper-decor">
+                <img src="assets/pic3.jpeg" alt="flowers" class="modal-decor-img">
+            </div>
+            <div class="modal-content">
+                <h2 id="modalTitle">For Ananya</h2>
+                <div class="modal-text" id="modalText" data-text="My dearest Ananya,\n\nYou are gentle like calm mornings, strong like quiet storms, and beautiful in ways words fail to explain. Every rose I send is a promise that distance only sharpens my love, never weakens it.\n\nAlways yours,\n"> <!-- text used by JS typewriter -->
+                </div>
+                <div class="modal-signature" id="modalSignature">— Shree</div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-cta" id="modalCTA">Read again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dateControl.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/romanticEffects.js"></script>
+    <style>
+        .fade-in-1 { animation: fadeInLine 1s ease 0.5s both; }
+        .fade-in-2 { animation: fadeInLine 1s ease 1.1s both; }
+        .fade-in-3 { animation: fadeInLine 1s ease 1.7s both; }
+        .fade-in-4 { animation: fadeInLine 1s ease 2.3s both; }
+        .fade-in-5 { animation: fadeInLine 1s ease 3.0s both; }
+        .fade-in-6 { animation: fadeInLine 1s ease 3.6s both; }
+        
+        @keyframes fadeInLine {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .photo-container {
+            position: relative;
+            display: inline-block;
+        }
+    </style>
+</body>
+</html>
+

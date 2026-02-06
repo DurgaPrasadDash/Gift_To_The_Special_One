@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Day - Feb 9</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant:wght@400;600&family=Poppins:wght@300;400;500&family=Inter:wght@300;400&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme theme-chocolate">
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="music-toggle" id="musicToggle">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Music</span>
+    </div>
+    <div class="petal-toggle" id="petalToggle" title="Toggle rose petals">
+        <span class="petal-icon">🌹</span>
+    </div>
+
+    <a href="index.html" class="back-button">← Back</a>
+
+    <div class="page-container">
+        <div class="page-content">
+            <h1 class="page-title">Chocolate Day</h1>
+            
+            <div class="page-text" style="margin-bottom: 50px;">
+                You're sweet…<br>
+                but also strong, unpredictable, and impossible to replace.
+            </div>
+            
+            <div class="chocolate-container">
+                <div class="chocolate-box">
+                    <div class="chocolate-message">You're my favorite flavor</div>
+                </div>
+                <div class="chocolate-box">
+                    <div class="chocolate-message">Sweet but never too much</div>
+                </div>
+                <div class="chocolate-box">
+                    <div class="chocolate-message">I crave you every day</div>
+                </div>
+                <div class="chocolate-box">
+                    <div class="chocolate-message">My favorite addiction is you</div>
+                </div>
+            </div>
+            
+            <div class="page-quote" style="margin-top: 50px;">
+                My favorite addiction is you.
+            </div>
+            
+            <div class="photo-container fade-in-6">
+                <div class="photo-montage">
+                    <div class="montage-item">
+                        <img src="assets/pic4.jpeg" alt="pic4" class="montage-photo">
+                    </div>
+                    <div class="montage-item">
+                        <img src="assets/pic5.jpeg" alt="pic5" class="montage-photo">
+                    </div>
+                    <div class="montage-item">
+                        <img src="assets/pic8.jpeg" alt="pic8" class="montage-photo">
+                    </div>
+                </div>
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255, 230, 230, 0.04); pointer-events: none; border-radius: 20px;"></div>
+            </div>
+
+            <button class="open-letter-btn">Open the letter</button>
+
+            <div class="letter-modal" aria-hidden="true">
+                <div class="modal-backdrop"></div>
+                <div class="modal-paper" role="dialog" aria-modal="true">
+                    <button class="modal-close" aria-label="Close letter">×</button>
+                    <div class="paper-decor">
+                        <img src="assets/pic10.jpeg" alt="decor" class="modal-decor-img">
+                    </div>
+                    <div class="modal-content">
+                        <h2>For Ananya</h2>
+                        <div class="modal-text" data-text="Sweetheart,\n\nEvery bite of chocolate reminds me of your laughter — indulgent, comforting, and impossible to forget. Even from a distance, you are sweetness I crave.\n\nAlways yours,\n"> 
+                        </div>
+                        <div class="modal-signature">— Shree</div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="modal-cta">Read again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dateControl.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/romanticEffects.js"></script>
+</body>
+</html>
+

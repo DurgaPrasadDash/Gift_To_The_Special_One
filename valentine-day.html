@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day - Feb 14</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant:wght@400;600&family=Poppins:wght@300;400;500&family=Inter:wght@300;400&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme theme-valentine">
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="music-toggle" id="musicToggle">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Music</span>
+    </div>
+    <div class="petal-toggle" id="petalToggle" title="Toggle rose petals">
+        <span class="petal-icon">🌹</span>
+    </div>
+
+    <a href="index.html" class="back-button">← Back</a>
+
+    <div class="page-container">
+        <div class="page-content">
+            <h1 class="page-title">Valentine's Day</h1>
+            
+            <div class="typewriter" id="typewriter1">
+                This is not the end.
+            </div>
+            
+            <div class="typewriter" id="typewriter2" style="margin-top: 30px;">
+                This is a chapter written from afar.
+            </div>
+            
+            <div class="page-quote" style="margin: 50px 0;">
+                From far away… but always yours.
+            </div>
+            
+            <div class="photo-montage">
+                <img src="assets/pic10.jpeg" alt="pic10" class="montage-photo" style="animation-delay: 0.2s;">
+                <img src="assets/pic11.jpeg" alt="pic11" class="montage-photo" style="animation-delay: 0.4s;">
+                <img src="assets/pic12.jpeg" alt="pic12" class="montage-photo" style="animation-delay: 0.6s;">
+            </div>
+            
+            <div style="margin-top: 60px; text-align: center;">
+                <a href="secret.html" class="interactive-button" id="secretLink" style="text-decoration: none; display: inline-block;">
+                    Continue...
+                </a>
+            </div>
+            
+            <button class="open-letter-btn">Open the letter</button>
+
+            <div class="letter-modal" aria-hidden="true">
+                <div class="modal-backdrop"></div>
+                <div class="modal-paper" role="dialog" aria-modal="true">
+                    <button class="modal-close" aria-label="Close letter">×</button>
+                    <div class="paper-decor">
+                        <img src="assets/pic13.jpeg" alt="decor" class="modal-decor-img">
+                    </div>
+                    <div class="modal-content">
+                        <h2>For Ananya</h2>
+                        <div class="modal-text" data-text="This is a chapter written from afar — but every chapter leads to home.\n\nWith all my heart,\n"> 
+                        </div>
+                        <div class="modal-signature">— Shree</div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="modal-cta">Read again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dateControl.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/romanticEffects.js"></script>
+    <script>
+        // Check if secret page is unlocked before showing link
+        document.addEventListener('DOMContentLoaded', () => {
+            const secretLink = document.getElementById('secretLink');
+            if (secretLink && window.dateController) {
+                if (!window.dateController.isPageUnlocked('secret.html')) {
+                    secretLink.style.display = 'none';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+

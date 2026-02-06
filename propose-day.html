@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propose Day - Feb 8</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant:wght@400;600&family=Poppins:wght@300;400;500&family=Inter:wght@300;400&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme theme-propose">
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="music-toggle" id="musicToggle">
+        <span class="music-icon">🎵</span>
+        <span class="music-text">Music</span>
+    </div>
+    <div class="petal-toggle" id="petalToggle" title="Toggle rose petals">
+        <span class="petal-icon">🌹</span>
+    </div>
+
+    <a href="index.html" class="back-button">← Back</a>
+
+    <div class="page-container">
+        <div class="page-content">
+            <h1 class="page-title">Propose Day</h1>
+            
+            <button class="interactive-button read-button" id="readButton">
+                Read Slowly
+            </button>
+            
+            <div id="proposalText" style="display: none;">
+                <div class="page-text" style="animation: fadeIn 1s ease;">
+                    I choose you, Shree.
+                </div>
+                <div class="page-text" style="animation: fadeIn 1s ease 0.5s both;">
+                    In patience.
+                </div>
+                <div class="page-text" style="animation: fadeIn 1s ease 1s both;">
+                    In silence.
+                </div>
+                <div class="page-text" style="animation: fadeIn 1s ease 1.5s both;">
+                    In love that doesn't rush.
+                </div>
+                
+                <div class="page-quote" style="animation: fadeIn 1s ease 2s both; margin-top: 40px;">
+                    I'm not asking you to stay.<br>
+                    I'm asking you to grow with me.
+                </div>
+            </div>
+            
+            <div class="photo-container fade-in-6">
+                <div class="photo-montage">
+                    <div class="montage-item">
+                        <img src="assets/pic13.jpeg" alt="pic13" class="montage-photo">
+                    </div>
+                    <div class="montage-item">
+                        <img src="assets/pic14.jpeg" alt="pic14" class="montage-photo">
+                    </div>
+                    <div class="montage-item">
+                        <img src="assets/pic8.jpeg" alt="pic8" class="montage-photo">
+                    </div>
+                </div>
+            </div>
+
+            <button class="open-letter-btn">Open the letter</button>
+
+            <div class="letter-modal" aria-hidden="true">
+                <div class="modal-backdrop"></div>
+                <div class="modal-paper" role="dialog" aria-modal="true">
+                    <button class="modal-close" aria-label="Close letter">×</button>
+                    <div class="paper-decor">
+                        <img src="assets/pic9.jpeg" alt="decor" class="modal-decor-img">
+                    </div>
+                    <div class="modal-content">
+                        <h2>For Ananya</h2>
+                        <div class="modal-text" data-text="I choose you today, tomorrow, and when miles test patience.\n\nWill you keep choosing me too?\n"> 
+                        </div>
+                        <div class="modal-signature">— Shree</div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="modal-cta">Read again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dateControl.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        const readButton = document.getElementById('readButton');
+        const proposalText = document.getElementById('proposalText');
+
+        readButton.addEventListener('click', () => {
+            // Let the heartbeat land before the words appear.
+            readButton.disabled = true;
+            readButton.classList.add('heartbeat');
+
+            setTimeout(() => {
+                readButton.style.display = 'none';
+                proposalText.style.display = 'block';
+            }, 900);
+        });
+    </script>
+    <script src="js/romanticEffects.js"></script>
+</body>
+</html>
+
